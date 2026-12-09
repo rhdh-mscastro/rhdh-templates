@@ -1,0 +1,39 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: parasol-insurance
+  description: Parasol Insurance claims management application
+  annotations:
+    backstage.io/kubernetes-id: parasol-insurance
+    janus-idp.io/tekton: parasol-insurance
+    # Used to show tekton pipelines and topology view items in Developer Hub
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=parasol-insurance
+    jira/project-key: PARASOL
+    quay.io/repository-slug: parasol/parasol-insurance
+spec:
+  type: service
+  lifecycle: production
+  owner: devteam1
+  system: parasol-insurance
+  providesApis:
+    - parasol-insurance-api
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: parasol-insurance-secured
+  description: Parasol Insurance application with secured build pipeline
+  annotations:
+    backstage.io/kubernetes-id: parasol-insurance-secured
+    # Used to show tekton pipelines and topology view items in Developer Hub
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=parasol-insurance-secured
+    janus-idp.io/tekton: parasol-insurance-secured
+    jira/project-key: PARASOL
+    quay.io/repository-slug: parasol/parasol-insurance
+spec:
+  type: service
+  lifecycle: production
+  owner: devteam1
+  system: parasol-insurance
+  providesApis:
+    - parasol-insurance-api
