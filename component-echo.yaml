@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-k8s-echo-demo
+  description: Sample component to test the RHDH Kubernetes plugin
+  annotations:
+    backstage.io/kubernetes-id: rhdh-k8s-echo-demo
+    backstage.io/kubernetes-namespace: echo
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=echo
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/rhdh-admin
