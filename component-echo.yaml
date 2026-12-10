@@ -10,4 +10,4 @@ metadata:
 spec:
   type: service
   lifecycle: experimental
-  owner: group:default/rhdh-admin
+  owner: group:default/ssa
